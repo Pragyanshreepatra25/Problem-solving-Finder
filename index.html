@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome</title>
+</head>
+<style>
+    body{
+        background-color: #464d9a;
+        align-items: center;
+        font-family: sans-serif;
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+      
+    }
+    .container{
+        width: 380px; 
+        min-height: 250px; 
+        background-color: #3f7eb1; 
+       color: white;
+       padding: 25px; 
+       border-radius: 15px;
+       box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); 
+
+    
+       display: flex;
+       flex-direction: column; 
+      gap: 10px;
+}
+.container h1{
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 15px; 
+    margin-top:0px;
+    text-shadow: 2px,2px,4px,rgba(0, 0, 0, 0.3);
+    color: #360e4f; 
+    
+}
+.container p{
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 0;
+    margin-top:0;
+    max-width: 90%;
+    text-align: center;
+}.container1 p{
+    font-size: 1.1em;
+    text-shadow:1px,1px,4px,rgba(0, 0, 0, 0.3);
+}
+animated-div {
+
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out; 
+    animation: pulse 2s infinite alternate, floatUpDown 3s ease-in-out infinite; 
+}
+
+
+.animated-div:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.35),
+                0 8px 8px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25), 0 6px 6px rgba(0, 0, 0, 0.2);
+    }
+    50% {
+        transform: scale(1.02); /* Less aggressive pulse */
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3), 0 8px 8px rgba(0, 0, 0, 0.25);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25), 0 6px 6px rgba(0, 0, 0, 0.2);
+    }
+}
+
+@keyframes floatUpDown {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+
+.animated-div {
+      animation: pulse 2s infinite alternate,
+               floatUpDown 4s ease-in-out infinite; 
+}
+
+</style>
+<body>
+    <div class="container  animated-div">
+        <h1>Welcome</h1>
+        <P1>Sign up or log in to try the AI search powered by Gemini. Thank you	&#128516;</P1><br>
+          <div class ="container1">
+           <p>Create an account: <a href="index1.html">Sign Up</a>                       <br>
+           Already have an account? <a href="index2.html">Login</a>  </p>   
+        </div>
+    </div>
+                 
+    
+</body>
+</html>
